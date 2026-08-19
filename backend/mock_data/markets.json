@@ -1,0 +1,90 @@
+[
+    {
+        "name": "سوق الملح",
+        "description": "أشهر سوق شعبي في صنعاء القديمة، أزقة متخصصة للتوابل والزبيب والفضة والجنابي والبخور، تجربة حسية كاملة للتراث اليمني.",
+        "governorate_id": 1,
+        "market_type": "سوق شعبي",
+        "location": "صنعاء القديمة",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqzycakcq/market-souq-al-milh.png",
+        "latitude": 15.3547,
+        "longitude": 44.2144,
+        "is_active": true
+    },
+    {
+        "name": "سوق الجنابي",
+        "description": "سوق متخصص في صناعة وبيع الجنبية اليمنية بمقابضها المزخرفة وأحزمتها الجلدية المطرزة يدوياً.",
+        "governorate_id": 1,
+        "market_type": "سوق حرف",
+        "location": "صنعاء القديمة",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqzycakcq/market-souq-al-milh.png",
+        "latitude": 15.3552,
+        "longitude": 44.2131,
+        "is_active": true
+    },
+    {
+        "name": "سوق سيئون الشعبي",
+        "description": "سوق حضرمي عريق يبيع العسل الدوعني والتمور والمنسوجات والأدوات الطينية التقليدية.",
+        "governorate_id": 2,
+        "market_type": "سوق شعبي",
+        "location": "سيئون - حضرموت",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqzycakcq/market-souq-al-milh.png",
+        "latitude": 15.9422,
+        "longitude": 48.7869,
+        "is_active": true
+    },
+    {
+        "name": "سوق الطويلة للسمك",
+        "description": "سوق سمك حيوي في الحديدة على البحر الأحمر، يعرض صيد اليوم الطازج من الأسماك والروبيان.",
+        "governorate_id": 8,
+        "market_type": "سوق سمك",
+        "location": "الحديدة - الكورنيش",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6epgqcakeq/gov-hodeidah-redsea.png",
+        "latitude": 14.7978,
+        "longitude": 42.9545,
+        "is_active": true
+    },
+    {
+        "name": "سوق كريتر القديم",
+        "description": "سوق تجاري عريق في عدن يمزج بين البضائع الحديثة والمنتجات المحلية والتوابل والعطور.",
+        "governorate_id": 5,
+        "market_type": "سوق شعبي",
+        "location": "كريتر - عدن",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6enrqcakdq/gov-aden-coast.png",
+        "latitude": 12.7833,
+        "longitude": 45.0333,
+        "is_active": true
+    },
+    {
+        "name": "سوق تعز للبن",
+        "description": "سوق متخصص في البن اليمني الأصيل ومشتقاته من القشر والبن المحمص من مدرجات جبل صبر.",
+        "governorate_id": 6,
+        "market_type": "سوق توابل",
+        "location": "تعز - وسط المدينة",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6etvicakfa/event-coffee-festival.png",
+        "latitude": 13.5789,
+        "longitude": 44.0219,
+        "is_active": true
+    },
+    {
+        "name": "سوق حجة الأسبوعي",
+        "description": "سوق أسبوعي جبلي يجتمع فيه أهل القرى لبيع المحاصيل والمواشي والحرف اليدوية.",
+        "governorate_id": 13,
+        "market_type": "سوق أسبوعي",
+        "location": "حجة",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqzycakcq/market-souq-al-milh.png",
+        "latitude": 15.6944,
+        "longitude": 43.6017,
+        "is_active": true
+    },
+    {
+        "name": "سوق صعدة للجلود",
+        "description": "سوق تقليدي مشهور بصناعة الجلود اليدوية والأحزمة والأحذية والمنتجات الجلدية المزخرفة.",
+        "governorate_id": 10,
+        "market_type": "سوق حرف",
+        "location": "صعدة القديمة",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqzycakcq/market-souq-al-milh.png",
+        "latitude": 16.9402,
+        "longitude": 43.7635,
+        "is_active": true
+    }
+]

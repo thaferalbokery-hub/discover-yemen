@@ -1,0 +1,56 @@
+{
+    "title": "destinations",
+    "type": "object",
+    "description": "الوجهات السياحية",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "name": {
+            "type": "string",
+            "description": "اسم الوجهة"
+        },
+        "description": {
+            "type": "string",
+            "description": "الوصف"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "معرف المحافظة"
+        },
+        "destination_type": {
+            "type": "string",
+            "description": "نوع الوجهة"
+        },
+        "latitude": {
+            "type": "number",
+            "description": "خط العرض"
+        },
+        "longitude": {
+            "type": "number",
+            "description": "خط الطول"
+        },
+        "main_image": {
+            "type": "string",
+            "description": "الصورة الرئيسية"
+        },
+        "gallery": {
+            "type": "string",
+            "description": "معرض الصور مفصولة بفاصلة"
+        },
+        "is_featured": {
+            "type": "boolean",
+            "description": "وجهة مميزة"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّلة"
+        }
+    },
+    "required": [
+        "name",
+        "description",
+        "governorate_id"
+    ]
+}

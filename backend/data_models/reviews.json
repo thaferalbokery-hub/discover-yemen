@@ -1,0 +1,44 @@
+{
+    "title": "reviews",
+    "type": "object",
+    "description": "تقييمات الوجهات",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "معرف المستخدم"
+        },
+        "user_name": {
+            "type": "string",
+            "description": "اسم صاحب التقييم"
+        },
+        "destination_id": {
+            "type": "integer",
+            "description": "معرف الوجهة"
+        },
+        "destination_name": {
+            "type": "string",
+            "description": "اسم الوجهة"
+        },
+        "rating": {
+            "type": "integer",
+            "description": "التقييم من 1 إلى 5"
+        },
+        "comment": {
+            "type": "string",
+            "description": "التعليق"
+        },
+        "status": {
+            "type": "string",
+            "description": "الحالة: pending أو approved أو hidden"
+        }
+    },
+    "required": [
+        "user_id",
+        "destination_id",
+        "rating"
+    ]
+}

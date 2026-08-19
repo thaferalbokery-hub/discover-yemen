@@ -1,0 +1,39 @@
+{
+    "title": "trips",
+    "type": "object",
+    "description": "رحلات المستخدمين",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "معرف المستخدم"
+        },
+        "name": {
+            "type": "string",
+            "description": "اسم الرحلة"
+        },
+        "start_date": {
+            "type": "string",
+            "description": "تاريخ البداية"
+        },
+        "end_date": {
+            "type": "string",
+            "description": "تاريخ النهاية"
+        },
+        "notes": {
+            "type": "string",
+            "description": "ملاحظات"
+        },
+        "status": {
+            "type": "string",
+            "description": "حالة الرحلة"
+        }
+    },
+    "required": [
+        "user_id",
+        "name"
+    ]
+}

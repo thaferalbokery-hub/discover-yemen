@@ -1,0 +1,44 @@
+{
+    "title": "foods",
+    "type": "object",
+    "description": "الأكلات اليمنية",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "name": {
+            "type": "string",
+            "description": "اسم الأكلة"
+        },
+        "description": {
+            "type": "string",
+            "description": "الوصف"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "معرف المحافظة"
+        },
+        "category": {
+            "type": "string",
+            "description": "التصنيف"
+        },
+        "cultural_info": {
+            "type": "string",
+            "description": "معلومة ثقافية"
+        },
+        "image": {
+            "type": "string",
+            "description": "الصورة"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّل"
+        }
+    },
+    "required": [
+        "name",
+        "description",
+        "governorate_id"
+    ]
+}

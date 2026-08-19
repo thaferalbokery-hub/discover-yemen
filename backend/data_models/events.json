@@ -1,0 +1,52 @@
+{
+    "title": "events",
+    "type": "object",
+    "description": "الفعاليات",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "name": {
+            "type": "string",
+            "description": "اسم الفعالية"
+        },
+        "description": {
+            "type": "string",
+            "description": "الوصف"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "معرف المحافظة"
+        },
+        "event_type": {
+            "type": "string",
+            "description": "نوع الفعالية"
+        },
+        "start_date": {
+            "type": "string",
+            "description": "تاريخ البداية"
+        },
+        "end_date": {
+            "type": "string",
+            "description": "تاريخ النهاية"
+        },
+        "location": {
+            "type": "string",
+            "description": "المكان"
+        },
+        "image": {
+            "type": "string",
+            "description": "الصورة"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّل"
+        }
+    },
+    "required": [
+        "name",
+        "description",
+        "governorate_id"
+    ]
+}

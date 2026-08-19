@@ -1,0 +1,90 @@
+[
+    {
+        "name": "مهرجان صنعاء التراثي",
+        "description": "مهرجان سنوي في صنعاء القديمة يعرض الحرف اليدوية والأزياء والفنون الشعبية والأكلات اليمنية التقليدية.",
+        "governorate_id": 1,
+        "event_type": "تراثية",
+        "start_date": "2026-09-10",
+        "end_date": "2026-09-18",
+        "location": "صنعاء القديمة - باب اليمن",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6etiqcakcq/event-heritage-festival.png",
+        "is_active": true
+    },
+    {
+        "name": "مهرجان القهوة اليمنية",
+        "description": "احتفالية بموسم حصاد البن اليمني تشمل جولات في المدرجات وورش تحميص وتذوق القهوة والقشر.",
+        "governorate_id": 21,
+        "event_type": "مهرجان",
+        "start_date": "2026-10-05",
+        "end_date": "2026-10-12",
+        "location": "مدرجات ريمة",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6etvicakfa/event-coffee-festival.png",
+        "is_active": true
+    },
+    {
+        "name": "أسبوع سقطرى البيئي",
+        "description": "فعالية بيئية للتعريف بالتنوع الحيوي في سقطرى تشمل جولات إرشادية وورش توعية بحماية شجرة دم الأخوين.",
+        "governorate_id": 3,
+        "event_type": "سياحية",
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-07",
+        "location": "حديبو - سقطرى",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eucacakeq/ad-socotra-travel-banner.png",
+        "is_active": true
+    },
+    {
+        "name": "معرض حضرموت للعسل",
+        "description": "معرض سنوي لمنتجي عسل السدر الدوعني بمشاركة النحّالين وعرض أدوات تربية النحل التقليدية.",
+        "governorate_id": 2,
+        "event_type": "معرض",
+        "start_date": "2026-09-25",
+        "end_date": "2026-09-30",
+        "location": "سيئون - حضرموت",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6esaacakea/food-bint-alsahn-honey.png",
+        "is_active": true
+    },
+    {
+        "name": "ليالي عدن الثقافية",
+        "description": "أمسيات فنية على كورنيش عدن تضم الغناء اللحجي والعدني ومعارض للفن التشكيلي المحلي.",
+        "governorate_id": 5,
+        "event_type": "ثقافية",
+        "start_date": "2026-12-01",
+        "end_date": "2026-12-05",
+        "location": "كورنيش عدن",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6enrqcakdq/gov-aden-coast.png",
+        "is_active": true
+    },
+    {
+        "name": "مهرجان تعز للفنون الشعبية",
+        "description": "عروض للرقصات التراثية اليمنية والبرع والمزمار مع مسابقات في الشعر الشعبي.",
+        "governorate_id": 6,
+        "event_type": "تقليدية",
+        "start_date": "2026-09-15",
+        "end_date": "2026-09-20",
+        "location": "تعز - قلعة القاهرة",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6etiqcakcq/event-heritage-festival.png",
+        "is_active": true
+    },
+    {
+        "name": "أيام مأرب الأثرية",
+        "description": "فعالية أثرية بجولات إرشادية في سد مأرب ومعبد أوام ومحاضرات عن حضارة سبأ والنقوش المسندية.",
+        "governorate_id": 9,
+        "event_type": "ثقافية",
+        "start_date": "2026-10-20",
+        "end_date": "2026-10-25",
+        "location": "مأرب - سد مأرب",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqaicakdq/site-marib-dam-ruins.png",
+        "is_active": true
+    },
+    {
+        "name": "مهرجان إب الأخضر",
+        "description": "احتفال بالمواسم الزراعية في إب مع أسواق للمنتجات المحلية وجولات في المدرجات الخضراء.",
+        "governorate_id": 4,
+        "event_type": "مهرجان",
+        "start_date": "2026-08-28",
+        "end_date": "2026-09-02",
+        "location": "إب - جبلة",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6encycakea/gov-ibb-terraces.png",
+        "is_active": true
+    }
+]

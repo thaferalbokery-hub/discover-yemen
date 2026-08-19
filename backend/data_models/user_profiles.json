@@ -1,0 +1,43 @@
+{
+    "title": "user_profiles",
+    "type": "object",
+    "description": "الملف الشخصي للمستخدم",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "معرف المستخدم"
+        },
+        "full_name": {
+            "type": "string",
+            "description": "الاسم الكامل"
+        },
+        "phone": {
+            "type": "string",
+            "description": "الهاتف"
+        },
+        "city": {
+            "type": "string",
+            "description": "المدينة"
+        },
+        "gender": {
+            "type": "string",
+            "description": "الجنس"
+        },
+        "bio": {
+            "type": "string",
+            "description": "نبذة"
+        },
+        "avatar": {
+            "type": "string",
+            "description": "الصورة الشخصية"
+        }
+    },
+    "required": [
+        "user_id",
+        "full_name"
+    ]
+}

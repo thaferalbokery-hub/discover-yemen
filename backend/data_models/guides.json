@@ -1,0 +1,60 @@
+{
+    "title": "guides",
+    "type": "object",
+    "description": "المرشدون السياحيون",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "name": {
+            "type": "string",
+            "description": "اسم المرشد"
+        },
+        "biography": {
+            "type": "string",
+            "description": "نبذة"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "معرف المحافظة"
+        },
+        "languages": {
+            "type": "string",
+            "description": "اللغات"
+        },
+        "experience_years": {
+            "type": "integer",
+            "description": "سنوات الخبرة"
+        },
+        "phone": {
+            "type": "string",
+            "description": "الهاتف"
+        },
+        "email": {
+            "type": "string",
+            "description": "البريد الإلكتروني"
+        },
+        "profile_image": {
+            "type": "string",
+            "description": "الصورة الشخصية"
+        },
+        "rating": {
+            "type": "number",
+            "description": "التقييم"
+        },
+        "is_available": {
+            "type": "boolean",
+            "description": "متاح"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّل"
+        }
+    },
+    "required": [
+        "name",
+        "biography",
+        "governorate_id"
+    ]
+}

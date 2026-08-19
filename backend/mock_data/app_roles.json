@@ -1,0 +1,24 @@
+[
+    {
+        "user_email": "admin@discoveryemen.ye",
+        "role": "Admin",
+        "is_active": true
+    },
+    {
+        "user_email": "manager.sanaa@discoveryemen.ye",
+        "role": "GovernorateManager",
+        "governorate_id": 1,
+        "is_active": true
+    },
+    {
+        "user_email": "manager.hadramawt@discoveryemen.ye",
+        "role": "GovernorateManager",
+        "governorate_id": 2,
+        "is_active": true
+    },
+    {
+        "user_email": "tourist@discoveryemen.ye",
+        "role": "Tourist",
+        "is_active": true
+    }
+]

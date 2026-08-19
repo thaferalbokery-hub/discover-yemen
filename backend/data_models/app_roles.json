@@ -1,0 +1,31 @@
+{
+    "title": "app_roles",
+    "type": "object",
+    "description": "أدوار المستخدمين في النظام",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "user_email": {
+            "type": "string",
+            "description": "بريد المستخدم"
+        },
+        "role": {
+            "type": "string",
+            "description": "الدور: Admin أو GovernorateManager أو Tourist"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "المحافظة المسؤول عنها"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّل"
+        }
+    },
+    "required": [
+        "user_email",
+        "role"
+    ]
+}

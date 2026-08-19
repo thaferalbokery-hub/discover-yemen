@@ -1,0 +1,47 @@
+[
+    {
+        "title": "رحلة سقطرى: أسبوع في جزيرة الأحلام",
+        "description": "برنامج سياحي متكامل لزيارة هضبة ديكسم وشاطئ ديحمري وكهوف سقطرى مع مرشد بيئي معتمد.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eucacakeq/ad-socotra-travel-banner.png",
+        "governorate_id": 3,
+        "start_date": "2026-08-01",
+        "end_date": "2026-12-31",
+        "is_active": true
+    },
+    {
+        "title": "جولة تراثية في صنعاء القديمة",
+        "description": "جولة مسائية في أزقة صنعاء القديمة تشمل الجامع الكبير وسوق الملح وتذوق القهوة اليمنية بالقشر.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6euoycakea/ad-sanaa-heritage-banner.png",
+        "governorate_id": 1,
+        "start_date": "2026-08-01",
+        "end_date": "2026-11-30",
+        "is_active": true
+    },
+    {
+        "title": "مسار حضرموت: شبام ووادي دوعن",
+        "description": "رحلة أربعة أيام بين ناطحات السحاب الطينية وقرى وادي دوعن وتذوق عسل السدر الأصلي.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6el2qcakcq/hero-yemen-shibam-sunset.png",
+        "governorate_id": 2,
+        "start_date": "2026-08-15",
+        "end_date": "2026-12-15",
+        "is_active": true
+    },
+    {
+        "title": "عرض موسم الأمطار في إب",
+        "description": "جولة في المدرجات الخضراء وجبلة التاريخية خلال موسم الأمطار مع إقامة في بيت ريفي تراثي.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6encycakea/gov-ibb-terraces.png",
+        "governorate_id": 4,
+        "start_date": "2026-07-01",
+        "end_date": "2026-09-30",
+        "is_active": true
+    },
+    {
+        "title": "إعلان منتهي: مهرجان الشتاء 2025",
+        "description": "عرض قديم لمهرجان شتوي انتهت مدة صلاحيته ويستخدم لاختبار تصفية الإعلانات النشطة.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6euoycakea/ad-sanaa-heritage-banner.png",
+        "governorate_id": 5,
+        "start_date": "2025-01-01",
+        "end_date": "2025-03-01",
+        "is_active": false
+    }
+]

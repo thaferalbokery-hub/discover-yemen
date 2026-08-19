@@ -1,0 +1,56 @@
+[
+    {
+        "name": "الثوب والجنبية والمشدة",
+        "description": "الزي الرجالي الصنعاني التقليدي: ثوب أبيض مع حزام مطرز وجنبية فضية ومشدة ملونة على الرأس.",
+        "governorate_id": 1,
+        "gender_category": "رجالي",
+        "cultural_significance": "الجنبية رمز للكرامة والانتماء الاجتماعي، وطريقة لبس المشدة تدل على منطقة صاحبها.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6esnacakdq/clothing-men-jambiya-thobe.png",
+        "is_active": true
+    },
+    {
+        "name": "الزي الصنعاني النسائي المطرز",
+        "description": "فستان نيلي مطرز بخيوط فضية وطينية بنقوش هندسية تقليدية، يُرفق بالحلي الفضية اليمنية.",
+        "governorate_id": 1,
+        "gender_category": "نسائي",
+        "cultural_significance": "التطريز اليدوي وأنماطه تختلف من منطقة لأخرى وتُورّث من الجدات إلى الأحفاد.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eszycakda/clothing-women-embroidered-dress.png",
+        "is_active": true
+    },
+    {
+        "name": "الفوطة الحضرمية",
+        "description": "إزار مخطط يلبسه الرجال في حضرموت مع قميص واسع، مناسب لمناخ الوادي والساحل.",
+        "governorate_id": 2,
+        "gender_category": "رجالي",
+        "cultural_significance": "تعبّر ألوان الفوطة وطريقة ربطها عن الانتماء المحلي في وادي حضرموت.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6esnacakdq/clothing-men-jambiya-thobe.png",
+        "is_active": true
+    },
+    {
+        "name": "الزي التهامي",
+        "description": "أزياء ملونة خفيفة في تهامة مع قبعات مصنوعة من سعف النخيل تناسب حرارة الساحل.",
+        "governorate_id": 8,
+        "gender_category": "مشترك",
+        "cultural_significance": "يعكس الزي التهامي التأثير الأفريقي والبيئة الساحلية الحارة في غرب اليمن.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eszycakda/clothing-women-embroidered-dress.png",
+        "is_active": true
+    },
+    {
+        "name": "الستارة العدنية",
+        "description": "زي نسائي عدني ملون بأقمشة خفيفة ونقوش زهرية، يعكس الطابع المنفتح لمدينة الميناء.",
+        "governorate_id": 5,
+        "gender_category": "نسائي",
+        "cultural_significance": "تأثرت الأزياء العدنية بحركة التجارة البحرية مع الهند وشرق أفريقيا.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eszycakda/clothing-women-embroidered-dress.png",
+        "is_active": true
+    },
+    {
+        "name": "الزي الجبلي في إب",
+        "description": "أزياء ريفية عملية بألوان زاهية تُلبس أثناء العمل في المدرجات الزراعية مع أغطية رأس واقية.",
+        "governorate_id": 4,
+        "gender_category": "مشترك",
+        "cultural_significance": "يجمع الزي بين الوظيفة العملية للعمل الزراعي والزينة التقليدية في المناسبات.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eszycakda/clothing-women-embroidered-dress.png",
+        "is_active": true
+    }
+]

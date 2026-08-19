@@ -1,0 +1,40 @@
+{
+    "title": "favorites",
+    "type": "object",
+    "description": "المفضلة",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "معرف المستخدم"
+        },
+        "item_type": {
+            "type": "string",
+            "description": "نوع العنصر"
+        },
+        "item_id": {
+            "type": "integer",
+            "description": "معرف العنصر"
+        },
+        "item_name": {
+            "type": "string",
+            "description": "اسم العنصر"
+        },
+        "item_image": {
+            "type": "string",
+            "description": "صورة العنصر"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "معرف المحافظة"
+        }
+    },
+    "required": [
+        "user_id",
+        "item_type",
+        "item_id"
+    ]
+}

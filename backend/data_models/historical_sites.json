@@ -1,0 +1,52 @@
+{
+    "title": "historical_sites",
+    "type": "object",
+    "description": "المواقع التاريخية",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "name": {
+            "type": "string",
+            "description": "اسم الموقع"
+        },
+        "description": {
+            "type": "string",
+            "description": "الوصف"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "معرف المحافظة"
+        },
+        "period": {
+            "type": "string",
+            "description": "الفترة التاريخية"
+        },
+        "location": {
+            "type": "string",
+            "description": "الموقع"
+        },
+        "latitude": {
+            "type": "number",
+            "description": "خط العرض"
+        },
+        "longitude": {
+            "type": "number",
+            "description": "خط الطول"
+        },
+        "image": {
+            "type": "string",
+            "description": "الصورة"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّل"
+        }
+    },
+    "required": [
+        "name",
+        "description",
+        "governorate_id"
+    ]
+}

@@ -1,0 +1,112 @@
+[
+    {
+        "name": "الجامع الكبير بصنعاء",
+        "description": "من أقدم المساجد في الإسلام، بُني في القرن الأول الهجري ويضم مكتبة مخطوطات نادرة وأعمدة حجرية تاريخية.",
+        "governorate_id": 1,
+        "period": "العصر الإسلامي الأول",
+        "location": "صنعاء القديمة",
+        "latitude": 15.3517,
+        "longitude": 44.2144,
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6emhqcakfa/gov-sanaa-old-city.png",
+        "is_active": true
+    },
+    {
+        "name": "معبد أوام (محرم بلقيس)",
+        "description": "أكبر معبد سبئي في اليمن، مخصص للإله المقه، بأعمدة حجرية ضخمة ونقوش مسندية تروي تاريخ مملكة سبأ.",
+        "governorate_id": 9,
+        "period": "مملكة سبأ",
+        "location": "مأرب",
+        "latitude": 15.4,
+        "longitude": 45.35,
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqaicakdq/site-marib-dam-ruins.png",
+        "is_active": true
+    },
+    {
+        "name": "قصر سيئون",
+        "description": "قصر طيني ضخم في حضرموت يعد من أكبر المباني الطينية في العالم، بُني في القرن التاسع عشر ويستخدم اليوم متحفاً.",
+        "governorate_id": 2,
+        "period": "القرن التاسع عشر",
+        "location": "سيئون - حضرموت",
+        "latitude": 15.9422,
+        "longitude": 48.7869,
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eonacakcq/gov-hadramawt-shibam.png",
+        "is_active": true
+    },
+    {
+        "name": "جامع الملكة أروى",
+        "description": "مسجد تاريخي في جبلة بناه في عهد الدولة الصليحية، ويضم قبر الملكة أروى بنت أحمد وزخارف جصية بديعة.",
+        "governorate_id": 4,
+        "period": "الدولة الصليحية",
+        "location": "جبلة - إب",
+        "latitude": 13.9231,
+        "longitude": 44.1489,
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqnacakda/museum-yemen-heritage-gallery.png",
+        "is_active": true
+    },
+    {
+        "name": "المدرسة الأشرفية",
+        "description": "مدرسة أثرية في تعز من العهد الرسولي بقبتين مزخرفتين ونقوش جصية وزخارف ملونة نادرة.",
+        "governorate_id": 6,
+        "period": "الدولة الرسولية",
+        "location": "تعز القديمة",
+        "latitude": 13.5789,
+        "longitude": 44.0219,
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eoaicakda/gov-taiz-castle.png",
+        "is_active": true
+    },
+    {
+        "name": "مدينة السوداء الأثرية",
+        "description": "مدينة معينية قديمة (نشان) في الجوف بأسوار ومعابد ونقوش مسندية تعود لأكثر من 2500 عام.",
+        "governorate_id": 17,
+        "period": "مملكة معين",
+        "location": "الجوف",
+        "latitude": 16.0333,
+        "longitude": 44.7167,
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqaicakdq/site-marib-dam-ruins.png",
+        "is_active": true
+    },
+    {
+        "name": "حصن ثلا",
+        "description": "حصن جبلي منيع في عمران بأسوار حجرية وصهاريج مياه قديمة، شاهد على تاريخ التحصينات اليمنية.",
+        "governorate_id": 18,
+        "period": "العصر الوسيط",
+        "location": "ثلا - عمران",
+        "latitude": 15.5333,
+        "longitude": 43.8833,
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eozycakfa/gov-mahwit-village.png",
+        "is_active": true
+    },
+    {
+        "name": "ميناء قنا التاريخي",
+        "description": "ميناء قديم في شبوة كان محطة رئيسية لتجارة اللبان والبخور بين اليمن والعالم القديم.",
+        "governorate_id": 11,
+        "period": "مملكة حضرموت القديمة",
+        "location": "بير علي - شبوة",
+        "latitude": 14.0167,
+        "longitude": 48.3167,
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6epgqcakeq/gov-hodeidah-redsea.png",
+        "is_active": true
+    },
+    {
+        "name": "سور صعدة الطيني",
+        "description": "سور المدينة القديمة المبني من الطين بأبواب تاريخية، من أبرز شواهد فن العمارة الطينية الدفاعية.",
+        "governorate_id": 10,
+        "period": "العصر الوسيط",
+        "location": "صعدة",
+        "latitude": 16.9402,
+        "longitude": 43.7635,
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6el2qcakcq/hero-yemen-shibam-sunset.png",
+        "is_active": true
+    },
+    {
+        "name": "قلعة صيرة",
+        "description": "قلعة تاريخية على جزيرة صخرية في عدن كانت تحمي المدينة والميناء من الغزو البحري.",
+        "governorate_id": 5,
+        "period": "العصر الطاهري",
+        "location": "كريتر - عدن",
+        "latitude": 12.7783,
+        "longitude": 45.0367,
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6enrqcakdq/gov-aden-coast.png",
+        "is_active": true
+    }
+]

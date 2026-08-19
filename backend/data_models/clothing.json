@@ -1,0 +1,44 @@
+{
+    "title": "clothing",
+    "type": "object",
+    "description": "الملابس التقليدية",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "name": {
+            "type": "string",
+            "description": "اسم الزي"
+        },
+        "description": {
+            "type": "string",
+            "description": "الوصف"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "معرف المحافظة"
+        },
+        "gender_category": {
+            "type": "string",
+            "description": "الفئة"
+        },
+        "cultural_significance": {
+            "type": "string",
+            "description": "الدلالة الثقافية"
+        },
+        "image": {
+            "type": "string",
+            "description": "الصورة"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّل"
+        }
+    },
+    "required": [
+        "name",
+        "description",
+        "governorate_id"
+    ]
+}

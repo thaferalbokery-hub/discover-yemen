@@ -1,0 +1,48 @@
+{
+    "title": "trip_items",
+    "type": "object",
+    "description": "عناصر الرحلة الرابطة بين الرحلة والوجهة",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "معرف المستخدم"
+        },
+        "trip_id": {
+            "type": "integer",
+            "description": "معرف الرحلة"
+        },
+        "destination_id": {
+            "type": "integer",
+            "description": "معرف الوجهة"
+        },
+        "destination_name": {
+            "type": "string",
+            "description": "اسم الوجهة"
+        },
+        "destination_image": {
+            "type": "string",
+            "description": "صورة الوجهة"
+        },
+        "visit_date": {
+            "type": "string",
+            "description": "تاريخ الزيارة"
+        },
+        "notes": {
+            "type": "string",
+            "description": "ملاحظات"
+        },
+        "order_index": {
+            "type": "integer",
+            "description": "الترتيب"
+        }
+    },
+    "required": [
+        "user_id",
+        "trip_id",
+        "destination_id"
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "title": "museums",
+    "type": "object",
+    "description": "المتاحف",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "name": {
+            "type": "string",
+            "description": "اسم المتحف"
+        },
+        "description": {
+            "type": "string",
+            "description": "الوصف"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "معرف المحافظة"
+        },
+        "address": {
+            "type": "string",
+            "description": "العنوان"
+        },
+        "image": {
+            "type": "string",
+            "description": "الصورة"
+        },
+        "opening_hours": {
+            "type": "string",
+            "description": "أوقات العمل"
+        },
+        "phone": {
+            "type": "string",
+            "description": "الهاتف"
+        },
+        "email": {
+            "type": "string",
+            "description": "البريد الإلكتروني"
+        },
+        "latitude": {
+            "type": "number",
+            "description": "خط العرض"
+        },
+        "longitude": {
+            "type": "number",
+            "description": "خط الطول"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّل"
+        }
+    },
+    "required": [
+        "name",
+        "description",
+        "governorate_id"
+    ]
+}

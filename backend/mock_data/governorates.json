@@ -1,0 +1,200 @@
+[
+    {
+        "name": "أمانة العاصمة صنعاء",
+        "description": "قلب اليمن التاريخي ومدينة القمريات والأبراج الطينية، مدرجة في قائمة التراث العالمي لليونسكو، تضم مدينة صنعاء القديمة وأسواقها الشعبية ومساجدها العريقة.",
+        "region": "الهضبة الوسطى",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6emhqcakfa/gov-sanaa-old-city.png",
+        "latitude": 15.3694,
+        "longitude": 44.191,
+        "is_active": true
+    },
+    {
+        "name": "حضرموت",
+        "description": "أكبر محافظات اليمن مساحة، تشتهر بمدينة شبام (مانهاتن الصحراء) ووادي دوعن وعسله الشهير وسواحل المكلا الممتدة على بحر العرب.",
+        "region": "الشرق",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eonacakcq/gov-hadramawt-shibam.png",
+        "latitude": 15.9333,
+        "longitude": 48.7833,
+        "is_active": true
+    },
+    {
+        "name": "أرخبيل سقطرى",
+        "description": "جزيرة الأحلام وموطن شجرة دم الأخوين، محمية طبيعية عالمية بتنوع نباتي فريد وشواطئ فيروزية وكهوف وجبال حجرية مذهلة.",
+        "region": "الجزر",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6emwacakeq/gov-socotra-dragon-trees.png",
+        "latitude": 12.4634,
+        "longitude": 53.8237,
+        "is_active": true
+    },
+    {
+        "name": "إب",
+        "description": "محافظة اللواء الأخضر، تتميز بمدرجاتها الزراعية وأمطارها الغزيرة وخضرتها الدائمة وقلاعها التاريخية مثل قلعة العدين وجبلة التاريخية.",
+        "region": "الهضبة الجنوبية",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6encycakea/gov-ibb-terraces.png",
+        "latitude": 13.9667,
+        "longitude": 44.1833,
+        "is_active": true
+    },
+    {
+        "name": "عدن",
+        "description": "العاصمة الاقتصادية والميناء التاريخي على خليج عدن، تشتهر بصهاريج الطويلة وكريتر وشاطئ أبين وكورنيشها البحري.",
+        "region": "الساحل الجنوبي",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6enrqcakdq/gov-aden-coast.png",
+        "latitude": 12.7855,
+        "longitude": 45.0187,
+        "is_active": true
+    },
+    {
+        "name": "تعز",
+        "description": "مدينة الثقافة والفن اليمني عند سفح جبل صبر، تضم قلعة القاهرة التاريخية والمدارس الأثرية ومناطق طبيعية مثل حيفان والمخا الساحلية.",
+        "region": "الهضبة الجنوبية",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eoaicakda/gov-taiz-castle.png",
+        "latitude": 13.5789,
+        "longitude": 44.0219,
+        "is_active": true
+    },
+    {
+        "name": "المحويت",
+        "description": "محافظة جبلية ساحرة بقرى معلقة على قمم الجبال وضباب دائم ومدرجات زراعية، تعد من أجمل الوجهات للطبيعة الجبلية في اليمن.",
+        "region": "الجبال الغربية",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eozycakfa/gov-mahwit-village.png",
+        "latitude": 15.47,
+        "longitude": 43.5528,
+        "is_active": true
+    },
+    {
+        "name": "الحديدة",
+        "description": "بوابة اليمن على البحر الأحمر، تشتهر بميناء الحديدة وجزيرة كمران وأسواق السمك والعمارة الساحلية التهامية المميزة.",
+        "region": "تهامة",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6epgqcakeq/gov-hodeidah-redsea.png",
+        "latitude": 14.7978,
+        "longitude": 42.9545,
+        "is_active": true
+    },
+    {
+        "name": "مأرب",
+        "description": "أرض مملكة سبأ وسد مأرب العظيم ومعبد أوام، أهم المواقع الأثرية في الجزيرة العربية وشاهد على حضارة يمنية عمرها آلاف السنين.",
+        "region": "الشرق",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqaicakdq/site-marib-dam-ruins.png",
+        "latitude": 15.4622,
+        "longitude": 45.3256,
+        "is_active": true
+    },
+    {
+        "name": "صعدة",
+        "description": "محافظة شمالية عريقة تشتهر بعمارتها الطينية القديمة وسورها التاريخي وحرفة صناعة الجلود والعنب والرمان.",
+        "region": "الشمال",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eozycakfa/gov-mahwit-village.png",
+        "latitude": 16.9402,
+        "longitude": 43.7635,
+        "is_active": true
+    },
+    {
+        "name": "شبوة",
+        "description": "أرض مملكة حضرموت القديمة وميناء قنا التاريخي، تضم مواقع أثرية مهمة وشواطئ بكراً وعيون مياه حارة.",
+        "region": "الشرق",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqaicakdq/site-marib-dam-ruins.png",
+        "latitude": 14.5333,
+        "longitude": 46.8333,
+        "is_active": true
+    },
+    {
+        "name": "ذمار",
+        "description": "مدينة الحمامات الطبيعية الحارة وسهل ذمار الزراعي، تضم بركان عصفور ومناطق تاريخية مثل حمام علي.",
+        "region": "الهضبة الوسطى",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6encycakea/gov-ibb-terraces.png",
+        "latitude": 14.5427,
+        "longitude": 44.4017,
+        "is_active": true
+    },
+    {
+        "name": "حجة",
+        "description": "محافظة جبلية بمدرجات زراعية وقلاع تاريخية وأسواق أسبوعية شعبية، وتشتهر بمدينة شهارة وجبل مسور.",
+        "region": "الجبال الغربية",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eozycakfa/gov-mahwit-village.png",
+        "latitude": 15.6944,
+        "longitude": 43.6017,
+        "is_active": true
+    },
+    {
+        "name": "لحج",
+        "description": "محافظة الحوطة وسهولها الزراعية وسد الوهط، تشتهر بتراثها الغنائي اللحجي وطبيعتها المتنوعة بين الساحل والجبل.",
+        "region": "الساحل الجنوبي",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6enrqcakdq/gov-aden-coast.png",
+        "latitude": 13.0333,
+        "longitude": 44.8833,
+        "is_active": true
+    },
+    {
+        "name": "المهرة",
+        "description": "أقصى شرق اليمن، تشتهر باللغة المهرية العريقة وشواطئ الغيضة وكهف قصر ولوحاتها الطبيعية على بحر العرب.",
+        "region": "الشرق",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6emwacakeq/gov-socotra-dragon-trees.png",
+        "latitude": 16.2,
+        "longitude": 52.1833,
+        "is_active": true
+    },
+    {
+        "name": "البيضاء",
+        "description": "محافظة وسطى تضم مواقع أثرية وحصوناً جبلية وطبيعة متنوعة بين السهول والجبال.",
+        "region": "الهضبة الوسطى",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eoaicakda/gov-taiz-castle.png",
+        "latitude": 13.9889,
+        "longitude": 45.5722,
+        "is_active": true
+    },
+    {
+        "name": "الجوف",
+        "description": "أرض المواقع الأثرية السبئية والمعينية مثل براقش والسوداء، وتضم سهولاً واسعة وآثاراً منقوشة بالمسند.",
+        "region": "الشمال",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eqaicakdq/site-marib-dam-ruins.png",
+        "latitude": 16.7911,
+        "longitude": 44.7,
+        "is_active": true
+    },
+    {
+        "name": "عمران",
+        "description": "محافظة العمارة الطينية العريقة ومدينة عمران القديمة بسورها التاريخي وجبل ذيبين.",
+        "region": "الشمال",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6emhqcakfa/gov-sanaa-old-city.png",
+        "latitude": 15.6594,
+        "longitude": 43.9439,
+        "is_active": true
+    },
+    {
+        "name": "الضالع",
+        "description": "محافظة جبلية بمناخ معتدل وقرى تراثية ومدرجات زراعية وعيون مياه طبيعية.",
+        "region": "الهضبة الجنوبية",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6encycakea/gov-ibb-terraces.png",
+        "latitude": 13.6957,
+        "longitude": 44.7311,
+        "is_active": true
+    },
+    {
+        "name": "أبين",
+        "description": "محافظة ساحلية زراعية تشتهر بدلتا أبين وشواطئ شقرة وطبيعتها الممتدة بين البحر والجبال.",
+        "region": "الساحل الجنوبي",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6epgqcakeq/gov-hodeidah-redsea.png",
+        "latitude": 13.6,
+        "longitude": 46.1,
+        "is_active": true
+    },
+    {
+        "name": "ريمة",
+        "description": "محافظة جبلية تشتهر بزراعة القهوة والبن اليمني الأصيل ومدرجاتها الخضراء وضبابها الدائم.",
+        "region": "الجبال الغربية",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eozycakfa/gov-mahwit-village.png",
+        "latitude": 14.6667,
+        "longitude": 43.6667,
+        "is_active": true
+    },
+    {
+        "name": "محافظة صنعاء",
+        "description": "تحيط بالعاصمة وتضم دار الحجر وشبام كوكبان وجبل النبي شعيب أعلى قمة في الجزيرة العربية.",
+        "region": "الهضبة الوسطى",
+        "cover_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6epticakea/dest-dar-al-hajar.png",
+        "latitude": 15.5,
+        "longitude": 44.2,
+        "is_active": true
+    }
+]

@@ -1,0 +1,43 @@
+{
+    "title": "governorates",
+    "type": "object",
+    "description": "المحافظات اليمنية",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "name": {
+            "type": "string",
+            "description": "اسم المحافظة"
+        },
+        "description": {
+            "type": "string",
+            "description": "وصف المحافظة"
+        },
+        "region": {
+            "type": "string",
+            "description": "الإقليم"
+        },
+        "cover_image": {
+            "type": "string",
+            "description": "صورة الغلاف"
+        },
+        "latitude": {
+            "type": "number",
+            "description": "خط العرض"
+        },
+        "longitude": {
+            "type": "number",
+            "description": "خط الطول"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّلة"
+        }
+    },
+    "required": [
+        "name",
+        "description"
+    ]
+}

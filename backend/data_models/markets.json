@@ -1,0 +1,52 @@
+{
+    "title": "markets",
+    "type": "object",
+    "description": "الأسواق الشعبية",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "name": {
+            "type": "string",
+            "description": "اسم السوق"
+        },
+        "description": {
+            "type": "string",
+            "description": "الوصف"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "معرف المحافظة"
+        },
+        "market_type": {
+            "type": "string",
+            "description": "نوع السوق"
+        },
+        "location": {
+            "type": "string",
+            "description": "الموقع"
+        },
+        "image": {
+            "type": "string",
+            "description": "الصورة"
+        },
+        "latitude": {
+            "type": "number",
+            "description": "خط العرض"
+        },
+        "longitude": {
+            "type": "number",
+            "description": "خط الطول"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّل"
+        }
+    },
+    "required": [
+        "name",
+        "description",
+        "governorate_id"
+    ]
+}

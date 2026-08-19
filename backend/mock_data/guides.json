@@ -1,0 +1,93 @@
+[
+    {
+        "name": "أحمد الشرعبي",
+        "biography": "مرشد سياحي معتمد في صنعاء القديمة متخصص في العمارة الطينية والنوافذ القمرية، يقدم جولات مشي في الأزقة التاريخية والأسواق الشعبية.",
+        "governorate_id": 1,
+        "languages": "العربية، الإنجليزية",
+        "experience_years": 9,
+        "phone": "+967 771 234 567",
+        "email": "ahmed.guide@discoveryemen.ye",
+        "profile_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eu3ycakdq/guide-male-sanaa.png",
+        "rating": 4.8,
+        "is_available": true,
+        "is_active": true
+    },
+    {
+        "name": "سمية المقطري",
+        "biography": "مرشدة سياحية في إب متخصصة في السياحة الريفية والمدرجات الزراعية وجولات القرى التراثية والطبخ اليمني التقليدي.",
+        "governorate_id": 4,
+        "languages": "العربية، الإنجليزية، الفرنسية",
+        "experience_years": 6,
+        "phone": "+967 733 445 566",
+        "email": "sumaya.guide@discoveryemen.ye",
+        "profile_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eviqcakda/guide-female-ibb.png",
+        "rating": 4.7,
+        "is_available": true,
+        "is_active": true
+    },
+    {
+        "name": "سالم بن عوض",
+        "biography": "مرشد حضرمي خبير في وادي حضرموت ومدينة شبام ووادي دوعن، ينظم رحلات تصوير ومبيت في القرى الطينية.",
+        "governorate_id": 2,
+        "languages": "العربية، الإنجليزية",
+        "experience_years": 12,
+        "phone": "+967 715 998 221",
+        "email": "salem.guide@discoveryemen.ye",
+        "profile_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eu3ycakdq/guide-male-sanaa.png",
+        "rating": 4.9,
+        "is_available": true,
+        "is_active": true
+    },
+    {
+        "name": "عبدالله كمال",
+        "biography": "مرشد بيئي في سقطرى متخصص في المسارات الجبلية والغطس ومراقبة الطيور والنباتات المتوطنة.",
+        "governorate_id": 3,
+        "languages": "العربية، الإنجليزية، المهرية",
+        "experience_years": 8,
+        "phone": "+967 738 112 004",
+        "email": "abdullah.guide@discoveryemen.ye",
+        "profile_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eu3ycakdq/guide-male-sanaa.png",
+        "rating": 5.0,
+        "is_available": true,
+        "is_active": true
+    },
+    {
+        "name": "هدى باشا",
+        "biography": "مرشدة سياحية في عدن تنظم جولات في كريتر وصهاريج الطويلة والكورنيش مع شرح لتاريخ الميناء.",
+        "governorate_id": 5,
+        "languages": "العربية، الإنجليزية",
+        "experience_years": 5,
+        "phone": "+967 777 300 118",
+        "email": "huda.guide@discoveryemen.ye",
+        "profile_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eviqcakda/guide-female-ibb.png",
+        "rating": 4.5,
+        "is_available": true,
+        "is_active": true
+    },
+    {
+        "name": "نبيل الحكيمي",
+        "biography": "مرشد في تعز متخصص في القلاع والمدارس الأثرية ورحلات جبل صبر وزيارة مزارع البن.",
+        "governorate_id": 6,
+        "languages": "العربية، الإنجليزية",
+        "experience_years": 7,
+        "phone": "+967 712 664 900",
+        "email": "nabil.guide@discoveryemen.ye",
+        "profile_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eu3ycakdq/guide-male-sanaa.png",
+        "rating": 4.6,
+        "is_available": false,
+        "is_active": true
+    },
+    {
+        "name": "فاطمة المرادي",
+        "biography": "مرشدة في مأرب متخصصة في المواقع الأثرية السبئية والنقوش المسندية وجولات سد مأرب ومعبد أوام.",
+        "governorate_id": 9,
+        "languages": "العربية، الإنجليزية، الألمانية",
+        "experience_years": 10,
+        "phone": "+967 770 551 332",
+        "email": "fatima.guide@discoveryemen.ye",
+        "profile_image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6eviqcakda/guide-female-ibb.png",
+        "rating": 4.9,
+        "is_available": true,
+        "is_active": true
+    }
+]

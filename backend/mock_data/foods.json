@@ -1,0 +1,92 @@
+[
+    {
+        "name": "السلتة",
+        "description": "الطبق الوطني اليمني، يُقدم ساخناً في قدر حجري مع الحلبة المخفوقة والمرق واللحم والخضار، ويؤكل مع خبز الملوج.",
+        "governorate_id": 1,
+        "category": "أطباق رئيسية",
+        "cultural_info": "تعد السلتة طبق الغداء الرئيسي في صنعاء، وتقدم عادة في وقت الظهيرة وتُشارك جماعياً من قدر واحد.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6ergqcakfa/food-saltah-stone-pot.png",
+        "is_active": true
+    },
+    {
+        "name": "المندي",
+        "description": "لحم غنم أو دجاج مطبوخ في حفرة تحت الأرض مع أرز مبخر بالبهارات، طبق حضرمي شهير انتشر في الجزيرة العربية.",
+        "governorate_id": 2,
+        "category": "أطباق رئيسية",
+        "cultural_info": "يقدّم المندي في المناسبات الكبرى والأعراس، ويرمز إلى الكرم الحضرمي.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6erticakeq/food-mandi-lamb-rice.png",
+        "is_active": true
+    },
+    {
+        "name": "بنت الصحن",
+        "description": "حلوى يمنية من طبقات رقيقة من العجين المدهون بالسمن وتُغطى بالعسل وحبة البركة، تقدّم ساخنة.",
+        "governorate_id": 1,
+        "category": "حلويات",
+        "cultural_info": "تعتبر بنت الصحن حلوى الضيافة الأولى في اليمن وتقدّم في الأعراس والمناسبات الدينية.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6esaacakea/food-bint-alsahn-honey.png",
+        "is_active": true
+    },
+    {
+        "name": "الزربيان",
+        "description": "أرز بالبهارات واللحم والزبادي، طبق عدني شهير يقدّم في المناسبات والولائم.",
+        "governorate_id": 5,
+        "category": "أطباق رئيسية",
+        "cultural_info": "يعكس الزربيان التأثير الهندي في المطبخ العدني بفعل التبادل التجاري عبر ميناء عدن.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6erticakeq/food-mandi-lamb-rice.png",
+        "is_active": true
+    },
+    {
+        "name": "الفحسة",
+        "description": "طبق شعبي من اللحم المفروم مع الطماطم والبهارات يُقدّم في قدر حجري ساخن مع الخبز.",
+        "governorate_id": 6,
+        "category": "أكلات شعبية",
+        "cultural_info": "من الأكلات المفضلة في مطاعم تعز الشعبية، وتُقدم على وجبة الغداء.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6ergqcakfa/food-saltah-stone-pot.png",
+        "is_active": true
+    },
+    {
+        "name": "خبز الملوج",
+        "description": "خبز يمني رقيق يُخبز في التنور الطيني، أساس مائدة الطعام اليمنية ويؤكل مع كل الأطباق.",
+        "governorate_id": 1,
+        "category": "خبز",
+        "cultural_info": "يُخبز الملوج في تنور طيني تقليدي، ولكل منطقة يمنية شكل ونكهة خاصة لخبزها.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6ergqcakfa/food-saltah-stone-pot.png",
+        "is_active": true
+    },
+    {
+        "name": "القهوة اليمنية بالقشر",
+        "description": "مشروب من قشر حبوب القهوة مع الزنجبيل والقرفة، له مذاق دافئ ورائحة مميزة.",
+        "governorate_id": 21,
+        "category": "مشروبات",
+        "cultural_info": "اليمن هو المصدر الأول لتجارة القهوة في العالم عبر ميناء المخا، ومنه جاءت كلمة (موكا).",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6etvicakfa/event-coffee-festival.png",
+        "is_active": true
+    },
+    {
+        "name": "العصيد",
+        "description": "طبق من دقيق القمح المطبوخ يقدّم مع السمن والعسل أو المرق، أكلة شعبية مغذية.",
+        "governorate_id": 4,
+        "category": "أكلات شعبية",
+        "cultural_info": "يقدّم العصيد في الشتاء وفي المناسبات العائلية بالمناطق الجبلية.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6ergqcakfa/food-saltah-stone-pot.png",
+        "is_active": true
+    },
+    {
+        "name": "عسل دوعن",
+        "description": "أجود أنواع العسل في العالم، يُنتج من أشجار السدر في وادي دوعن بحضرموت وله قيمة غذائية عالية.",
+        "governorate_id": 2,
+        "category": "أطباق رئيسية",
+        "cultural_info": "عسل دوعن جزء من الهوية الاقتصادية والثقافية لحضرموت ويُقدّم كهدية ثمينة للضيوف.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6esaacakea/food-bint-alsahn-honey.png",
+        "is_active": true
+    },
+    {
+        "name": "المعصوب",
+        "description": "حلوى من الموز والخبز والعسل والقشطة، وجبة إفطار شعبية محبوبة في المدن اليمنية.",
+        "governorate_id": 5,
+        "category": "حلويات",
+        "cultural_info": "يشتهر المعصوب في عدن وتعز ويقدّم في مقاهي الإفطار الشعبية.",
+        "image": "https://mgx-backend-cdn.metadl.com/generate/images/1505287/2026-08-19/uy6esaacakea/food-bint-alsahn-honey.png",
+        "is_active": true
+    }
+]

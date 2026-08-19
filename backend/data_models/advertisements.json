@@ -1,0 +1,43 @@
+{
+    "title": "advertisements",
+    "type": "object",
+    "description": "الإعلانات السياحية",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "المعرف"
+        },
+        "title": {
+            "type": "string",
+            "description": "العنوان"
+        },
+        "description": {
+            "type": "string",
+            "description": "الوصف"
+        },
+        "image": {
+            "type": "string",
+            "description": "الصورة"
+        },
+        "governorate_id": {
+            "type": "integer",
+            "description": "معرف المحافظة"
+        },
+        "start_date": {
+            "type": "string",
+            "description": "تاريخ البداية"
+        },
+        "end_date": {
+            "type": "string",
+            "description": "تاريخ النهاية"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "مفعّل"
+        }
+    },
+    "required": [
+        "title",
+        "description"
+    ]
+}
