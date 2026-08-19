@@ -1,24 +1,27 @@
 # التبعيات
 node_modules/
 .pnpm-store/
-.pnp
-.pnp.js
 
 # مخرجات البناء
 dist/
-dist-ssr/
 build/
-.vite/
-*.local
+*.tsbuildinfo
 
-# متغيرات البيئة والمفاتيح السرية
+# متغيرات البيئة والمفاتيح
 .env
 .env.*
 !.env.example
 *.pem
 *.key
 
-# ملفات السجلات
+# ملفات النظام والمحرر
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# السجلات
 logs/
 *.log
 npm-debug.log*
@@ -26,34 +29,13 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# ملفات نظام التشغيل
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# ملفات المحررات
-.vscode/*
-!.vscode/extensions.json
-.idea/
-*.swp
-*.swo
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-
-# ملفات مؤقتة
-.cache/
-.temp/
-tmp/
-coverage/
-
-# ملفات بايثون (الخلفية)
+# Python
 __pycache__/
 *.py[cod]
-*.egg-info/
 .venv/
 venv/
 
-# ملفات إعداد المنصة
-.mgx/
+# مؤقتات
+.cache/
+.temp/
+coverage/
